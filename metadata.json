@@ -1,0 +1,6 @@
+{
+  "name": "汐屿鱼歌 · 海岛水系与生灵图鉴",
+  "description": "探索一座被蔚蓝大海环抱的立体手绘海岛，观察山湖、溪流、滩涂、珊瑚浅湾与外海中的多样鱼类与岛上动物，与垂钓渔翁一同体验海岛生态互动。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
